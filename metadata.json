@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Vision OCR Architect",
+  "description": "Browser-only PDF and Image OCR platform using Gemini Vision API. Features local processing, complex layout analysis, and DOCX assembly.",
+  "requestFramePermissions": []
+}
